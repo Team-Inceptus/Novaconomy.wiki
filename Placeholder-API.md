@@ -38,16 +38,3 @@ int lastDepositAmount = Integer.parseInt(PlaceholderAPI.setPlaceholders(player, 
 ```
 
 More Placeholder Documentation will soon follow.
-
-## Examples with Inputs
-Inputs can be added to some placeholders for things like balances.
-
-### **`balance`**
-
-The player's current balance.
-
-```java
-// Player player = ...
-if (!Economy.exists("MyEconomy")) return; // Ensure Economy Exists
-int balance = Integer.parseInt(PLaceholderAPI.setPlaceholders(player, "%novaconomy_balance[MyEconomy]%");
-```
