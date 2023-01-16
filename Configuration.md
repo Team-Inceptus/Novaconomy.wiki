@@ -20,23 +20,7 @@ Notifications: true
 ## Language
 The language of messages, names of items in Graphical Interfaces, as well as any other wording displayed by the plugin.
 
-As of v1.6.2, this is the current list of supported Languages:
-```
-en (English)
-es (Spanish / Español)
-fr (French / Français)
-de (German / Deutsch)
-pt (Portuguese / Português)
-ja (Japanese / 日本)
-zh (Chinese / 中国人)
-it (Italian / Italiano)
-fi (Finnish / Suomi)
-nb (Norwegian Bokmål / Norsk Bokmål)
-sv (Swedish / Svenska)
-ko (Korean / 한국어)
-id (Indonesian / Indonesia)
-ru (Russian / Русский)
-```
+More information about Languages can be found [here](https://github.com/Team-Inceptus/Novaconomy/wiki/Languages).
 
 ```yml
 Language: en
