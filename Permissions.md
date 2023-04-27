@@ -80,7 +80,12 @@ Access to viewing information about a bank, such as a bank's balance.
 Access to withdrawing money from a Bank.
 
 ### `novaconomy.user.bank.deposit`
-Access to depositing money into a Bank, available for withdraw later.
+Access to depositing money into a Bank, available for withdrawal later.
+
+## User Market Permissions
+
+### `novaconomy.user.market`
+Access to all user-related Market Actions and Commands.
 
 # Administrator Permissions
 Permissions that are, by default, given to those **only with operator permissions,** or manually set by a permissions plugin.
@@ -97,7 +102,7 @@ Access to deleting **other** businesses only.
 ### `novaconomy.admin.tax_event`
 Access to calling custom tax events, configurable in the configuration.
 
-## Administrator Economy Commands
+## Administrator Economy Permissions
 
 ### `novaconomy.economy`
 Access to all administrative Economy-related actions.
@@ -126,3 +131,19 @@ Access to creating checks, without requiring withdrawal from one's own balance.
 
 ### `novaconomy.economy.interest`
 Access to enabling/disabling balance interest on every or certain economies.
+
+## Administrator Market Permissions
+
+### `novaconomy.admin.market`
+Access to all admin-related Market Actions & Commands.
+
+### `novaconomy.admin.market.bypass_limit`
+Access to bypassing the daily market Purchase Limit.
+
+### `novaconomy.admin.market.bypass_membership`
+Access to bypassing the market membership requirement (if it is enabled).
+
+### `novaconomy.admin.market.manage_membership`
+Access to managing your and others' market membership status.
+
+If the sender does not have `novaconomy.admin.market.bypass_membership`, they are not allowed to manage their own market membership status. 
