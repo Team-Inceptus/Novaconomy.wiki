@@ -66,4 +66,4 @@ This requires the SQL Database feature to be enabled with a proper host, port, d
 
 Database-To-File conversion **will not** automatically delete files stored on the SQL Instance after successfully converting them to Disk Storage.
 
-This feature will automatically run on start-up **regardless* if the Database feature is enabled. This means that proper host, port, driver, and login information must be present in order for it to properly succeed.
+This feature will automatically run on start-up **regardless** if the Database feature is enabled. This means that proper host, port, driver, and login information must be present in order for it to properly succeed.
