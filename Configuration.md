@@ -463,3 +463,119 @@ Business:
 
     ClickReward: 5
 ```
+
+# Market
+
+Configuration for the Novaconomy Market.
+
+Enable the Novaconomy Market here:
+
+```yml
+Market:
+  # Set to true to enable
+  Enabled: true
+```
+
+## Price Override
+
+Override the price for an item in the Novaconomy Market. Economy Conversion Rates will automatically be applied when purchasing.
+
+```yml
+Market:
+  # Item Names are case insensitive
+  # Must be available in the Novaconomy Market
+  PriceOverride:
+    DIAMOND: 500
+    dirt_block: 12
+    Grass_Block: 24
+
+```
+
+## Bank Deposit
+
+Enables whether the money that was used to purchase on the Novaconomy Market will automatically deposit into the Novaconomy Bank.
+
+```yml
+Market:
+  # Set to true to enable
+  Deposit: true
+```
+
+## Selling Market
+
+Activated by `/market sell`, you can sell items on the Novaconomy market for a similar price back.
+
+### Sell Percentage
+
+The percentage multiplied to the original price of an item, which is what you will receive upon selling the item. Defaults to `75%` or `0.75`.
+
+```yml
+Market:
+  # Supports decimals and integers
+  SellPercentage: 0.75
+```
+
+### Sell Stock
+
+Whether items that players sell to the market will add to the item's stock on the Novaconomy Market. For example, if a player sells 5 apples, then 5 apples will be added to the market's stock.
+
+```yml
+Market:
+  # Set to 'true' to enable
+  SellStock: true
+```
+
+## Market Restock
+
+Manage how items sold on the Market will be resock.
+
+```yml
+Market:
+  Restock:
+    # Set to true to enable automatic restock
+    Enabled: true
+```
+
+### Restock Amount
+
+How much stock should be added to all items on a restock event.
+
+```yml
+Market:
+  Restock:
+    # Default is 1,000, supports integers only
+    Amount: 1000
+```
+
+### Restock IntervalTicks
+
+How often the market should automatically restock, in ticks (1/20 of a second)
+
+```yml
+Market:
+  Restock:
+    # Default is 24h in ticks
+    IntervalTicks: 1728000
+```
+
+## Market Membership
+
+How much players should pay to gain access to the Novaconomy Market. Enabled by default.
+
+```yml
+Market:
+  Membership:
+    # Set to 'true' to enable
+    Enabled: true
+```
+
+### Membership Cost
+
+How much a membership costs by default. Economy conversion rates will automatically be applied.
+
+```yml
+Market:
+  Membership:
+    # Supports decimals and integers
+    Amount: 1000.0
+```
