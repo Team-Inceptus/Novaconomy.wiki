@@ -2,7 +2,7 @@
 Information about Novaconomy's Placeholder API.
 
 ## Placeholder Registry
-All Current Placeholders are available [here](https://github.com/Team-Inceptus/Novaconomy/blob/master/plugin/src/main/java/us/teaminceptus/novaconomy/Placeholders.java) in the Maps provided.
+All Current Placeholders are available [here](https://github.com/Team-Inceptus/Novaconomy/blob/master/plugin/src/main/java/us/teaminceptus/novaconomy/placeholderapi/Placeholders.java#L44) in the Maps provided.
 
 **Placeholders are automatically registered if the plugin detects that Placeholder API is present.** All Placeholders must be appended by `novaconomy` in order for them to parse correctly.
 
