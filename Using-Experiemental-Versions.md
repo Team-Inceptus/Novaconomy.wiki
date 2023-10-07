@@ -32,4 +32,6 @@ The new plugin should be located in `plugin/build/libs`. It should be named `nov
 
 # Using the CI
 
-[Github Actions](https://github.com/Team-Inceptus/Novaconomy/actions) has a feature where all built artifacts are stored in a ZIP file. Locate the action linked to the commit showing which experimental build you'd like to use, and locate the JAR named `novaconomy-<version>-SNAPSHOT.jar`.
+[Github Actions](https://github.com/Team-Inceptus/Novaconomy/actions) has a feature where all built artifacts are stored in a ZIP file. 
+
+Locate the action linked to the commit showing which experimental build you'd like to use, click on `Create Artifacts`, then click on the `novaconomy` item shown at the bottom. This will download a ZIP file. Once downloaded, locate the JAR named `novaconomy-<version>-SNAPSHOT.jar`.
