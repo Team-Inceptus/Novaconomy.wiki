@@ -10,7 +10,7 @@ CommandVersion: auto
 ```
 
 # MessageHandler
-The message handler of the plugin. To learn about what this does, see the [Message Handlers](https://github.com/Team-Inceptus/Novaconomy/wiki/Message-Handlers)
+The message handler of the plugin. To learn about what this does, see the [Message Handlers](https://github.com/Team-Inceptus/Novaconomy/wiki/Message-Handlers) page.
 
 This can be one of four values:
 - `BUKKIT` for the Bukkit Message Handler
