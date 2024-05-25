@@ -30,8 +30,16 @@ gradlew clean build
 
 The new plugin should be located in `plugin/build/libs`. It should be named `novaconomy-<version>-SNAPSHOT.jar`. Other JARs are not usable as plugins and are there for other purposes.
 
+# Using Jenkins 
+
+Non-experimental builds are available on [Jenkins](https://ci.codemc.io/job/gmitch215/job/Novaconomy/).
+
 # Using the CI
 
 [Github Actions](https://github.com/Team-Inceptus/Novaconomy/actions) has a feature where all built artifacts are stored in a ZIP file. 
 
 Locate the action linked to the commit showing which experimental build you'd like to use, click on `Create Artifacts`, then click on the `novaconomy` item shown at the bottom. This will download a ZIP file. Once downloaded, locate the JAR named `novaconomy-<version>-SNAPSHOT.jar`.
+
+> [!NOTE]
+>
+> Due to a bug, this requires you to have a GitHub Account.
