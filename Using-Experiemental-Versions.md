@@ -8,7 +8,7 @@ Branches on the repository are labeled according to their version number. For ex
 
 ## Downloading & Building a Version
 
-This tutorial requires [Git](https://git-scm.com/). Please download both if you do not own them. This tutorial expects you to also have the [Java Development Kit](https://www.oracle.com/java/technologies/downloads/) on your computer.
+This tutorial requires [Git](https://git-scm.com/). Please download these tools if you do not own them. This tutorial expects you to also have the [Java Development Kit](https://www.oracle.com/java/technologies/downloads/) on your computer.
 
 0.) Open a Terminal (Command Prompt on Windows, Terminal on Mac/Linux, etc)
 
